@@ -1,0 +1,29 @@
+Package: mrmoptapp
+Title: LLM-Powered Media Mix Planning App
+Version: 0.1.0
+Type: App
+Description: Conversational media-mix planning powered by mrmopt and Claude.
+Authors@R: person("Ben", "Shaffer", email = "shafferbendenis@gmail.com", role = c("aut", "cre"))
+License: MIT
+Imports:
+    shiny,
+    bslib,
+    brand.yml,
+    shinychat,
+    ellmer,
+    btw,
+    mirai,
+    promises,
+    mrmopt,
+    dplyr,
+    tidyr,
+    tibble,
+    ggplot2,
+    scales,
+    reactable,
+    purrr,
+    patchwork,
+    readr,
+    here,
+    testthat
+Encoding: UTF-8
